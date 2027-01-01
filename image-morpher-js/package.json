@@ -17,7 +17,7 @@
     "promisify": "^0.0.3"
   },
   "devDependencies": {
-    "@testing-library/jest-dom": "^6.2.0",
+    "@testing-library/jest-dom": "^8.0.0",
     "chai": "^6.0.1",
     "jest": "^30.0.0",
     "jest-environment-jsdom": "^30.0.0",
